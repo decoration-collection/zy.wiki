@@ -19,4 +19,48 @@ TYPE: Ajax
 
 返回值 - JSON
 
-标准ajax返回
+标准ajax返回  
+
+
+---------------------
+
+## 编辑CASE
+
+URL: /admin/case/edit
+
+Method: POST
+
+TYPE: Ajax
+
+| 参数名称  |  说明 |
+| ------------ | ------------ |
+| case_id | 案例ID  |
+
+
+返回值 - JSON 
+| 参数名称  |  说明 |
+| ------------ | ------------ |
+| style_id | 风格ID  |
+| desc| 描述  |
+| build  | 楼盘  |
+| designer_id  | 设计师ID  |
+
+标准ajax返回  
+
+---------------------
+
+## 删除CASE
+
+URL: /admin/case/del
+
+Method: POST
+
+TYPE: Ajax
+
+| 参数名称  |  说明 |
+| ------------ | ------------ |
+| case_id | 风格ID  |
+
+返回值 - JSON
+
+标准ajax返回  
