@@ -4,7 +4,7 @@
 
 ## 添加STYLE
 
-URL: /admin/style/add
+URL: /admin/style/a_add
 
 Method: POST
 
@@ -25,7 +25,7 @@ TYPE: Ajax
 
 ## 编辑STYLE
 
-URL: /admin/style/edit
+URL: /admin/style/a_edit
 
 Method: POST
 
@@ -47,7 +47,7 @@ TYPE: Ajax
 
 ## 删除STYLE
 
-URL: /admin/style/del
+URL: /admin/style/a_del
 
 Method: POST
 
