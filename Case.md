@@ -37,7 +37,8 @@ TYPE: Ajax
 | case_id | 案例ID  |
 
 
-返回值 - JSON 
+返回值 - JSON  
+
 | 参数名称  |  说明 |
 | ------------ | ------------ |
 | style_id | 风格ID  |
