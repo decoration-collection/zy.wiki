@@ -3,7 +3,7 @@
 ---------------------
 ## 添加DESIGNER
 
-URL: /admin/designers/a_add
+URL: /admin/designer/a_add
 
 Method: POST
 
