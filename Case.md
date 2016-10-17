@@ -12,6 +12,7 @@ TYPE: Ajax
 
 | 参数名称  |  说明 |
 | ------------ | ------------ |
+| name | 名称  |
 | style_id | 风格ID  |
 | desc| 描述  |
 | build  | 楼盘  |
@@ -36,6 +37,7 @@ TYPE: Ajax
 | 参数名称  |  说明 |
 | ------------ | ------------ |
 | case_id | 案例ID  |
+| name | 名称  |
 | style_id | 风格ID  |
 | desc| 描述  |
 | build  | 楼盘  |
