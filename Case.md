@@ -16,6 +16,7 @@ TYPE: Ajax
 | desc| 描述  |
 | build  | 楼盘  |
 | designer_id  | 设计师ID  |
+| aimgs | 案例图片数组 |
 
 返回值 - JSON
 
@@ -39,6 +40,7 @@ TYPE: Ajax
 | desc| 描述  |
 | build  | 楼盘  |
 | designer_id  | 设计师ID  |
+| aimgs | 案例图片数组 |
 
 
 返回值 - JSON  
