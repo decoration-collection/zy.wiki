@@ -43,7 +43,7 @@ TYPE: Ajax
 
 ## 删除DESIGNER
 
-URL: /admin/craft/a_del
+URL: /admin/single_del
 
 Method: POST
 
