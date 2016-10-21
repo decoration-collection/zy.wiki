@@ -3,7 +3,7 @@
 ---------------------
 ## 添加CRAFT
 
-URL: /admin/craft/a_add
+URL: /admin/crafts/a_add
 
 Method: POST
 
@@ -23,7 +23,7 @@ TYPE: Ajax
 
 ## 编辑CRAFT
 
-URL: /admin/craft/a_edit
+URL: /admin/crafts/a_edit
 
 Method: POST
 
